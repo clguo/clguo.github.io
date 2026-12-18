@@ -13,7 +13,7 @@ Ph.D. in Applied Mathematics and Computer Science
 Research: Generative AI, Diffusion Models, Efficient Visual Generation
 The University of Hong Kong, Hong Kong Jun. 2026 – Sep. 2026
 Visiting Ph.D. Researcher Supervisor: Prof. Lequan Yu
-Research: Agentic AI for Medical Image Generation
+Research: Medical Image Generation
 Budapest University of Technology and Economics, Hungary Jan. 2019 – Jan. 2021
 M.Sc. in Computer Engineering GPA: 4.39/5.00; Full Scholarship
 RESEARCH EXPERIENCE
