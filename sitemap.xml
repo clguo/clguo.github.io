@@ -2,10 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://clguo.github.io/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url><loc>https://clguo.github.io/GeneFlowV2/</loc><lastmod>2026-12-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://clguo.github.io/MaskDiME/</loc><priority>0.8</priority></url>
+  <url><loc>https://clguo.github.io/SA-UNetv2/</loc><priority>0.8</priority></url>
   <url><loc>https://clguo.github.io/tutorials/video-generation/</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://clguo.github.io/tutorials/video-generation/foundations/</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://clguo.github.io/tutorials/video-generation/foundations/comparison.html</loc><lastmod>2026-10-28</lastmod></url>
