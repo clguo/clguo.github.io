@@ -1,6 +1,28 @@
 const publicationsData = {
   "publications": [
     {
+      "title": "GeneFlowV2: RNA-Controllable Histology Generation and Counterfactual Editing",
+      "authors": [
+        "Changlu Guo",
+        "A. N. Christensen",
+        "A. B. Dahl",
+        "L. Yu",
+        "M. R. Hannemose"
+      ],
+      "venue": "International Conference on Learning Representations (ICLR) 2027",
+      "tag": "ICLR 2027",
+      "tagHot": true,
+      "thumbnail": "images/geneflowv2/teaser.jpg",
+      "selected": 1,
+      "award": "Code, weights & 1M-scale data released",
+      "links": {
+        "paper": "https://openreview.net/forum?id=UjbhM3TSyJ",
+        "code": "https://github.com/clguo/GeneFlowV2",
+        "project": "https://clguo.github.io/GeneFlowV2/",
+        "models": "https://huggingface.co/ChangluGuo/GeneFlowV2"
+      }
+    },
+    {
       "title": "MaskDiME: Adaptive Masked Diffusion for Precise and Efficient Visual Counterfactual Explanations",
       "authors": [
         "Changlu Guo",
@@ -9,6 +31,7 @@ const publicationsData = {
         "M. R. Hannemose"
       ],
       "venue": "Computer Vision and Pattern Recognition (CVPR) 2026",
+      "tag": "CVPR 2026",
       "thumbnail": "images/thumbs/maskdime.png?v=20261017-result",
       "selected": 1,
       "award": "CVPR Compute Efficiency Award (26 out of 4,000+ papers)",
@@ -29,6 +52,7 @@ const publicationsData = {
         "A. B. Dahl"
       ],
       "venue": "British Machine Vision Conference (BMVC) 2026",
+      "tag": "BMVC 2026",
       "thumbnail": "images/thumbs/fire.png?v=20261017-result",
       "label": "FiRe",
       "selected": 1,
@@ -48,6 +72,7 @@ const publicationsData = {
         "A. B. Dahl"
       ],
       "venue": "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2027",
+      "tag": "WACV 2027",
       "thumbnail": "images/thumbs/clear.png?v=20261030-result",
       "label": "CLEAR",
       "selected": 1,
@@ -68,6 +93,7 @@ const publicationsData = {
         "A. B. Dahl"
       ],
       "venue": "arXiv:2609.15647 (2026)",
+      "tag": "arXiv 2026",
       "thumbnail": "images/thumbs/meddime.png",
       "label": "MedDiME",
       "selected": 1,
@@ -84,6 +110,7 @@ const publicationsData = {
         "M. R. Hannemose"
       ],
       "venue": "MICCAI Workshop on Deep Generative Models 2025",
+      "tag": "MICCAI-W 2025",
       "thumbnail": "images/thumbs/medart.png",
       "selected": 1,
       "award": "Long Oral Presentation",
@@ -103,6 +130,7 @@ const publicationsData = {
         "M. R. Hannemose"
       ],
       "venue": "IEEE International Symposium on Biomedical Imaging (ISBI 2026)",
+      "tag": "ISBI 2026",
       "thumbnail": "images/thumbs/saunetv2.png?v=20261017-result",
       "selected": 1,
       "award": "Oral Presentation",
@@ -123,6 +151,7 @@ const publicationsData = {
         "C. Fan"
       ],
       "venue": "2020 25th International Conference on Pattern Recognition (ICPR)",
+      "tag": "ICPR 2020",
       "thumbnail": "images/thumbs/saunet.png",
       "selected": 1,
       "award": "767 Citations (Nov. 2026)",
@@ -141,6 +170,7 @@ const publicationsData = {
         "W. Zhou"
       ],
       "venue": "2019 IEEE 19th International Conference on Bioinformatics and Bioengineering (BIBE)",
+      "tag": "BIBE 2019",
       "thumbnail": "images/thumbs/sdunet.png",
       "selected": 0,
       "award": "140 Citations (Nov. 2026)",
@@ -160,6 +190,7 @@ const publicationsData = {
         "Y. Yi"
       ],
       "venue": "ICASSP 2021-2021 IEEE International Conference on Acoustics, Speech and Signal Processing",
+      "tag": "ICASSP 2021",
       "thumbnail": "images/thumbs/carunet.png",
       "selected": 1,
       "award": "123 Citations (Nov. 2026)",
@@ -176,6 +207,7 @@ const publicationsData = {
         "Y. Yi"
       ],
       "venue": "Chinese Conference on Biometric Recognition (CCBR) 2025",
+      "tag": "CCBR 2025",
       "thumbnail": "images/thumbs/amunet.png",
       "selected": 0,
       "award": "",
@@ -193,6 +225,7 @@ const publicationsData = {
         "W. Wang"
       ],
       "venue": "Frontiers in Public Health 10, 1056226 (2022)",
+      "tag": "Front. Public Health 2022",
       "selected": 0,
       "award": "",
       "links": {
@@ -211,6 +244,7 @@ const publicationsData = {
         "Y. Li"
       ],
       "venue": "ICASSP 2020-2020 IEEE International Conference on Acoustics, Speech and Signal Processing",
+      "tag": "ICASSP 2020",
       "thumbnail": "images/thumbs/dresunet.png",
       "selected": 0,
       "award": "",
@@ -228,6 +262,7 @@ const publicationsData = {
         "H. Bian"
       ],
       "venue": "International Conference on Neural Information Processing (ICONIP) 2020",
+      "tag": "ICONIP 2020",
       "thumbnail": "images/thumbs/rsanet.png",
       "selected": 0,
       "award": "",
@@ -241,6 +276,7 @@ const publicationsData = {
         "Changlu Guo"
       ],
       "venue": "arXiv preprint arXiv:2309.08402",
+      "tag": "arXiv 2023",
       "thumbnail": "images/thumbs/3dsaunet.png",
       "selected": 0,
       "award": "",
@@ -258,6 +294,7 @@ const publicationsData = {
         "Y. Yi"
       ],
       "venue": "International Conference on Neural Information Processing (ICONIP) 2023",
+      "tag": "ICONIP 2023",
       "thumbnail": "images/thumbs/cascnet.png",
       "selected": 0,
       "award": "",
@@ -278,6 +315,7 @@ const publicationsData = {
         "..."
       ],
       "venue": "NeuroImage, 121399 (2025)",
+      "tag": "NeuroImage 2025",
       "thumbnail": "images/thumbs/ipgp.png",
       "selected": 0,
       "award": "",

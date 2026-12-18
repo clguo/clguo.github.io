@@ -71,11 +71,19 @@ function createPublicationElement(publication) {
   // Create thumbnail
   const thumbnail = document.createElement('div');
   thumbnail.className = 'pub-thumbnail';
+  const addTag = () => {
+    if (!publication.tag) return;
+    const tag = document.createElement('span');
+    tag.className = publication.tagHot ? 'pub-tag hot' : 'pub-tag';
+    tag.textContent = publication.tag;
+    thumbnail.appendChild(tag);
+  };
   const showTextCover = () => {
     thumbnail.classList.add('pub-label');
     thumbnail.onclick = null;
     thumbnail.textContent = publication.label || publication.title.split(':')[0];
     thumbnail.setAttribute('aria-hidden', 'true');
+    addTag();
   };
 
   if (publication.thumbnail) {
@@ -85,6 +93,7 @@ function createPublicationElement(publication) {
     thumbnailImg.src = publication.thumbnail;
     thumbnailImg.alt = `${publication.title} thumbnail`;
     thumbnail.appendChild(thumbnailImg);
+    addTag();
   } else {
     showTextCover();
   }
@@ -144,26 +153,33 @@ function createPublicationElement(publication) {
     const links = document.createElement('div');
     links.className = 'pub-links';
 
-    if (publication.links.pdf) {
-      const pdfLink = document.createElement('a');
-      pdfLink.href = publication.links.pdf;
-      pdfLink.textContent = '[PDF]';
-      links.appendChild(pdfLink);
-    }
-
-    if (publication.links.code) {
-      const codeLink = document.createElement('a');
-      codeLink.href = publication.links.code;
-      codeLink.textContent = '[Code]';
-      links.appendChild(codeLink);
-    }
-
-    if (publication.links.project) {
-      const projectLink = document.createElement('a');
-      projectLink.href = publication.links.project;
-      projectLink.textContent = '[Project Page]';
-      links.appendChild(projectLink);
-    }
+    const linkTypes = [
+      ['paper', 'fas fa-file-alt', 'Paper'],
+      ['pdf', 'fas fa-file-pdf', 'PDF'],
+      ['code', 'fab fa-github', 'Code'],
+      ['project', 'fas fa-globe', 'Project Page'],
+      ['models', null, 'Models'],
+      ['data', null, 'Data']
+    ];
+    linkTypes.forEach(([key, icon, label]) => {
+      if (!publication.links[key]) return;
+      const a = document.createElement('a');
+      a.href = publication.links[key];
+      if (icon) {
+        const i = document.createElement('i');
+        i.className = icon;
+        i.setAttribute('aria-hidden', 'true');
+        a.appendChild(i);
+      } else {
+        const hf = document.createElement('span');
+        hf.className = 'hf';
+        hf.setAttribute('aria-hidden', 'true');
+        hf.textContent = '\u{1F917}';
+        a.appendChild(hf);
+      }
+      a.appendChild(document.createTextNode(label));
+      links.appendChild(a);
+    });
 
     content.appendChild(links);
   }
