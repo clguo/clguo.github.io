@@ -154,7 +154,7 @@ const publicationsData = {
       "tag": "ICPR 2020",
       "thumbnail": "images/thumbs/saunet.png",
       "selected": 1,
-      "award": "767 Citations (Nov. 2026)",
+      "award": "780 Citations (Dec. 2026)",
       "links": {
         "pdf": "https://arxiv.org/pdf/2004.03696.pdf",
         "code": "https://github.com/clguo/SA-UNet"
@@ -173,7 +173,7 @@ const publicationsData = {
       "tag": "BIBE 2019",
       "thumbnail": "images/thumbs/sdunet.png",
       "selected": 0,
-      "award": "140 Citations (Nov. 2026)",
+      "award": "140 Citations (Dec. 2026)",
       "links": {
         "pdf": "https://ieeexplore.ieee.org/document/8942005",
         "code": "https://github.com/clguo/SD_Unet_Keras"
@@ -193,7 +193,7 @@ const publicationsData = {
       "tag": "ICASSP 2021",
       "thumbnail": "images/thumbs/carunet.png",
       "selected": 1,
-      "award": "123 Citations (Nov. 2026)",
+      "award": "127 Citations (Dec. 2026)",
       "links": {
         "pdf": "https://ieeexplore.ieee.org/document/9414578",
         "code": "https://github.com/clguo/CAR-UNet"
