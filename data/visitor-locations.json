@@ -1,7 +1,7 @@
 {
   "source": "https://mapmyvisitors.com/web/1c6nq",
   "since": "2026-07-18",
-  "updatedAt": "2026-12-26T01:21:17+00:00",
+  "updatedAt": "2026-12-26T07:26:01+00:00",
   "sourcePeriod": {
     "start": "2026-01-01",
     "end": "2026-12-31"
@@ -66,6 +66,11 @@
       "name": "Kokkedal, Denmark",
       "lat": 55.9121,
       "lon": 12.5001
+    },
+    {
+      "name": "Kozieglowy, Poland",
+      "lat": 52.447,
+      "lon": 16.9901
     },
     {
       "name": "Madison, United States",
